@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "format": "atlasforge-lite/1",
+    "image": "atlas.png",
+    "size": {
+      "w": 242,
+      "h": 239
+    },
+    "padding": 3,
+    "extrude": 1,
+    "sort": "area",
+    "power_of_two": false
+  },
+  "frames": {
+    "bars/charge.png": {
+      "x": 3,
+      "y": 199,
+      "w": 93,
+      "h": 26
+    },
+    "bars/clock.png": {
+      "x": 113,
+      "y": 82,
+      "w": 70,
+      "h": 27
+    },
+    "bars/link.png": {
+      "x": 74,
+      "y": 118,
+      "w": 83,
+      "h": 24
+    },
+    "bits/arrow.png": {
+      "x": 74,
+      "y": 148,
+      "w": 44,
+      "h": 44
+    },
+    "bits/cube.png": {
+      "x": 192,
+      "y": 3,
+      "w": 46,
+      "h": 46
+    },
+    "bits/cursor.png": {
+      "x": 192,
+      "y": 55,
+      "w": 38,
+      "h": 52
+    },
+    "bits/power.png": {
+      "x": 102,
+      "y": 198,
+      "w": 38,
+      "h": 38
+    },
+    "bits/pulse.png": {
+      "x": 189,
+      "y": 113,
+      "w": 50,
+      "h": 37
+    },
+    "cards/beacon.png": {
+      "x": 3,
+      "y": 118,
+      "w": 65,
+      "h": 75
+    },
+    "cards/console.png": {
+      "x": 3,
+      "y": 64,
+      "w": 104,
+      "h": 48
+    },
+    "cards/radar.png": {
+      "x": 113,
+      "y": 3,
+      "w": 73,
+      "h": 73
+    },
+    "cards/signal.png": {
+      "x": 3,
+      "y": 3,
+      "w": 104,
+      "h": 55
+    }
+  }
+}
