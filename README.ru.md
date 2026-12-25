@@ -1,5 +1,7 @@
 ![Oncilla Midnight • atlasforge](docs/header.svg)
 
+**[Интерактивный просмотр атласа](https://oncillaa.github.io/atlasforge/index.html)** · **[Скачать релиз v0.1.0](https://github.com/Oncillaa/atlasforge/releases/tag/v0.1.0)** · [Автоматические тесты](https://github.com/Oncillaa/atlasforge/actions/workflows/test.yml)
+
 # AtlasForge Lite
 
 **Собирает разрозненные PNG-спрайты и иконки в один прозрачный атлас.**
