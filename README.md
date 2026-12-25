@@ -1,10 +1,14 @@
+![Oncilla Midnight • atlasforge](docs/header.svg)
+
 # AtlasForge Lite
 
 **Pack loose PNG sprites into one transparent sheet, with coordinates you can verify.**
 
 [Читать по-русски](README.ru.md) · [Atlas JSON](demo/packed/atlas.json) · [Offline inspector](demo/packed/preview.html)
 
-![Orbit UI demo: 12 original geometric sprites arranged on a single transparent atlas](demo/packed/atlas.png)
+![AtlasForge’s offline inspector in Chromium, with the original 12-sprite demo](docs/screenshot.png)
+
+**Screenshots:** [Desktop inspector](docs/screenshot.png) · [Mobile frame search](docs/mobile.png) · [Original packed PNG texture](demo/packed/atlas.png). The screenshots are real runs of the bundled demo, not concept art.
 
 For small games and UI kits that already have separate PNG files. AtlasForge gives you the sheet, stable pixel rectangles, and an optional browser inspector without an account, a local server, or a GUI packing step.
 
@@ -23,7 +27,7 @@ atlasforge pack demo/sprites -o out --max-width 256 --max-height 256 --padding 3
 atlasforge verify out/atlas.json
 ```
 
-Open `out/preview.html` in a browser. It embeds the actual PNG and works offline. Click an outline or a row to match positions and filenames; search by name to isolate frames. The included demo packs 12 original Orbit UI shapes into 242 × 239 px.
+Open `out/preview.html` in a browser. It embeds the actual PNG and works offline. Click an outline or a row to match positions and filenames; search by name to isolate frames. Switch between checkerboard, dark or light backgrounds and show/hide nonselected frame outlines to inspect transparency and pixel edges. The included demo packs 12 original Orbit UI shapes into 242 × 239 px.
 
 ```sh
 atlasforge pack path/to/sprites --max-width 1024 --max-height 512 --sort height --power-of-two --dry-run
@@ -31,6 +35,10 @@ python -m unittest discover -s tests -v
 ```
 
 Use `python -m atlasforge` in place of `atlasforge` if console scripts are not on your path. To rebuild the demo, first run `python demo/make_sprites.py` and repeat the packing example. Its icons are generated from simple geometry and covered by the repository's MIT license.
+
+## Browser QA (optional)
+
+The standard unit suite needs no browser. To exercise the actual offline demo in Chromium with Playwright installed, run `python tests/browser_smoke.py` (or add `--chromium /path/to/chromium`). It checks frame selection in both directions, filter counts and empty state, background/outlines, mobile layout and no outbound requests.
 
 ## Output contract
 

@@ -1,12 +1,18 @@
+![Oncilla Midnight • atlasforge](docs/header.svg)
+
 # AtlasForge Lite
 
 **Собирает разрозненные PNG-спрайты и иконки в один прозрачный атлас.**
 
 [English](README.md) · [Пример JSON](demo/packed/atlas.json) · [HTML-инспектор](demo/packed/preview.html)
 
-![Демо Orbit UI: 12 спрайтов в одном атласе](demo/packed/atlas.png)
+![AtlasForge: HTML-инспектор с 12 реальными спрайтами демо Orbit UI в Chromium](docs/screenshot.png)
+
+**Скриншоты работы:** [Инспектор на ПК](docs/screenshot.png) · [Мобильный поиск спрайтов](docs/mobile.png) · [Оригинальный PNG-атлас](demo/packed/atlas.png). Сняты в реальном Chromium на встроенном демо, это не макеты.
 
 Для инди-игр и UI-наборов: на входе папка с PNG, на выходе готовая текстура и координаты. Одинаковые файлы и параметры дают одинаковую раскладку. Никаких аккаунтов, сервера или ручной раскладки.
+
+В HTML-инспекторе можно фильтровать кадры, выбирать фон (шахматный, тёмный или светлый) и скрывать контуры невыбранных кадров.
 
 ## Запуск
 
@@ -38,3 +44,7 @@ python -m unittest discover -s tests -v
 Почему такой подход используют: [Godot AtlasTexture](https://docs.godotengine.org/en/stable/classes/class_atlastexture.html) показывает, как взять отдельный прямоугольник атласа; в [Unity Sprite Atlas](https://docs.unity3d.com/Manual/class-SpriteAtlas.html) описаны преимущества и ограничения объединения спрайтов. Если тебя устраивает встроенный пакер движка, менять его не нужно. AtlasForge полезен, когда сами PNG и JSON нужны отдельно от движка.
 
 [Лицензия MIT](LICENSE).
+
+## Проверка браузера (необязательно)
+
+Юнит-тесты работают без браузера. Для проверки реального локального HTML-демо в Chromium с установленным Playwright запусти `python tests/browser_smoke.py` (или укажи `--chromium /path/to/chromium`). Проверяются выбор кадра в обе стороны, фильтрация, пустой результат, смена фона и контуров, мобильная вёрстка и отсутствие внешних запросов.
