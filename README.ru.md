@@ -1,4 +1,4 @@
-![AtlasForge Lite — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![AtlasForge Lite · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 **[Интерактивный просмотр атласа](https://oncillaa.github.io/atlasforge/index.html)** · **[Скачать релиз v0.1.0](https://github.com/Oncillaa/atlasforge/releases/tag/v0.1.0)** · [Автоматические тесты](https://github.com/Oncillaa/atlasforge/actions/workflows/test.yml)
 
